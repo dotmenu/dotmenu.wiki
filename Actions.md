@@ -6,5 +6,5 @@ Actions are the methods that will run when you select an option.
 
 ```cs
 Action[] actions = { Option1Selected, Option2Selected };
-.Actions(actions)
+.Actions(actions)...
 ```
