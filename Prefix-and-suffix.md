@@ -1,8 +1,8 @@
-## What is the prefix and suffix
+**What is the prefix and suffix**
 
 The prefix is the text shown at the begining of the option name.
 
-## Example
+**Example**
 
 ```cs
 string prefix = "<< ";
