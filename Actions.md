@@ -1,8 +1,8 @@
-## What are actions
+**What are actions**
 
 Actions are the methods that will run when you select an option.
 
-## Example
+**Example**
 
 ```cs
 Action[] actions = { Option1Selected, Option2Selected };
