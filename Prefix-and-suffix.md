@@ -8,5 +8,7 @@ The prefix is the text shown at the begining of the option name.
 string prefix = "<< ";
 string suffix = ">> ";
 .Prefix(prefix)
-.Suffix(suffix)...
+.PrefixWhenSelected(prefix)
+.Suffix(suffix)
+SuffixWhenSelected(suffix)...
 ```
