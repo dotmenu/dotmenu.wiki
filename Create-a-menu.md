@@ -6,6 +6,17 @@ To create a menu you must first create an instance of the menu class.
 Menu menu = new();
 ```
 
-## Setting a prompt (optional)
+# Setting a prompt (optional)
 
 The prompt is the messages sent before the menu options.
+
+```cs
+menu.Prompt("Select an option:");
+```
+
+# Set colours (optional)
+
+You can change the foreground and background with the colors method.
+
+menu.Colors(ConsoleColor.Yellow, ConsoleColor.DarkBlue)
+    .ColorsWhenSelected(ConsoleColor.DarkBlue, ConsoleColor.Yellow);
