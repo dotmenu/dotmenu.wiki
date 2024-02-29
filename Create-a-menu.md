@@ -30,9 +30,9 @@ menu.ColorsWhenSelected(ConsoleColor.DarkBlue, ConsoleColor.Yellow);
 To add options you can use the AddOption method. First you specify the option name then the action that'll be run.
 
 ```cs
-menu.AddOption("Option 1", () => Console.WriteLine("You selected Option 1"), "> ", " <")
-    .AddOption("Option 2", () => Console.WriteLine("You selected Option 2"), "[ ", " ]")
-    .AddOption("Option 3", () => Console.WriteLine("You selected Option 3"), "- ", " -");
+menu.AddOption("Option 1", () => Console.WriteLine("You selected Option 1")
+    .AddOption("Option 2", () => Console.WriteLine("You selected Option 2")
+    .AddOption("Option 3", () => Console.WriteLine("You selected Option 3");
 ```
 
 # Running the menu
