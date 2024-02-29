@@ -19,6 +19,8 @@ menu.Prompt("Select an option:");
 You can change the foreground and background with the colors method.
 
 ```cs
-menu.Colors(ConsoleColor.Yellow, ConsoleColor.DarkBlue)
-    menu.ColorsWhenSelected(ConsoleColor.DarkBlue, ConsoleColor.Yellow);
+menu.Colors(ConsoleColor.Yellow, ConsoleColor.DarkBlue)  
+```
+```cs
+menu.ColorsWhenSelected(ConsoleColor.DarkBlue, ConsoleColor.Yellow);
 ```
