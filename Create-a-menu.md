@@ -27,7 +27,7 @@ menu.ColorsWhenSelected(ConsoleColor.DarkBlue, ConsoleColor.Yellow);
 
 # Options
 
-To add options you can use the AddOption method. First you specify the option name then the action that'll be run and finally the prompt.
+To add options you can use the AddOption method. First you specify the option name then the action that'll be run.
 
 ```cs
 menu.AddOption("Option 1", () => Console.WriteLine("You selected Option 1"), "> ", " <")
