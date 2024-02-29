@@ -20,5 +20,5 @@ You can change the foreground and background with the colors method.
 
 ```cs
 menu.Colors(ConsoleColor.Yellow, ConsoleColor.DarkBlue)
-    .ColorsWhenSelected(ConsoleColor.DarkBlue, ConsoleColor.Yellow);
+    menu.ColorsWhenSelected(ConsoleColor.DarkBlue, ConsoleColor.Yellow);
 ```
