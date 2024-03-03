@@ -1,1 +1,1 @@
-Welcome to the CrystalsSharp wiki! CrystalSharp is your go-to C# package for easily creating menus. Explore our wiki sections below for guidance. An installation guide can be found on our [nuget page](https://www.nuget.org/packages/CrystalSharpMenu/)
+Welcome to the CrystalsSharp wiki! CrystalSharp is your go-to C# package for easily creating menus. Explore our wiki sections below for guidance.
