@@ -18,10 +18,14 @@ menu.Prompt("Select an option:");
 
 You can change the foreground and background with the colors method.
 
+**Note:** You must install Spectre.Console for this to work.
+
 ```cs
+using Spectre.Console;
 menu.Colors(Color.Yellow, Color.DarkBlue)  
 ```
 ```cs
+using Spectre.Console;
 menu.ColorsWhenSelected(Color.DarkBlue, Color.Yellow);
 ```
 
