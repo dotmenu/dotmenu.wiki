@@ -1,1 +1,3 @@
-Welcome to the CrystalSharp wiki! CrystalSharp is your go-to C# package for easily creating menus. Explore our wiki sections below for guidance.
+Welcome to the dotmenu wiki!
+
+Dotmenu is a straightforward console menu library designed to streamline user interactions in console applications.
