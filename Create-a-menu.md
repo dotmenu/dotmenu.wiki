@@ -3,7 +3,7 @@
 To create a menu, you must first create an instance of the `Menu` class.
 
 ```csharp
-Menu menu = new Menu();
+Menu menu = Menu.New();
 ```
 
 ## Setting a prompt (optional)
