@@ -1,5 +1,41 @@
-# Installing via .NET CLI
+## .NET CLI
 
-```cs
-dotnet add package CrystalSharpMenu
+```
+dotnet add package Natesworks.Dotmenu --version 1.0.0
+```
+
+## Package Manager Console in Visual Studio
+
+```
+NuGet\Install-Package Natesworks.Dotmenu -Version 1.0.0
+```
+
+## PackageRefrence
+
+Add this to your project file.
+
+```
+<PackageReference Include="Natesworks.Dotmenu" Version="1.0.0" />
+```
+
+## Paket
+
+```
+paket add Natesworks.Dotmenu --version 1.0.0
+```
+
+## Script & Interactive
+
+```
+#r "nuget: Natesworks.Dotmenu, 1.0.0"
+```
+
+## Cake
+
+```
+#addin nuget:?package=Natesworks.Dotmenu&version=1.0.0
+```
+
+```
+#tool nuget:?package=Natesworks.Dotmenu&version=1.0.0
 ```
