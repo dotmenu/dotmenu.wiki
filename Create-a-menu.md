@@ -35,15 +35,9 @@ menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"
 
 ## Dynamic Options (new)
 
-Dynamic options are options that are updated every set amount of ms (default 1000).
+Dynamic options are options that automatically update, when their value changes.
 
-You can change the ms using the TextUpdateDelay method.
-
-```cs
-menu.TextUpdateDelay(500);
-```
-
-Heres an example of a menu option that shows the current time:
+Here's an example of a menu option that shows the current time:
 
 ```cs
 menu.AddOption(() => $"Current Time: {DateTime.Now.ToString("HH:mm:ss")}", () => {});
