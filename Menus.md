@@ -1,10 +1,12 @@
-## Add directive
+## Adding directive
+
+For the package to work you must add the Natesworks.DotMenu directive.
 
 ```cs
 using Natesworks.DotMenu;
 ```
 
-## Creating a menu
+## Menu creation
 
 To create a menu, you must first create an instance of the `Menu` class.
 
@@ -12,7 +14,7 @@ To create a menu, you must first create an instance of the `Menu` class.
 Menu menu = Menu.New();
 ```
 
-## Setting a prompt
+## Prompt
 
 The prompt is the message shown before the menu options.
 
@@ -20,7 +22,7 @@ The prompt is the message shown before the menu options.
 menu.SetPrompt("Select an option:");
 ```
 
-## Set colors
+## Colors
 
 You can change the foreground and background colors using the `Colors` method.
 
@@ -37,6 +39,21 @@ To add options, you can use the `AddOption` method. First, you specify the optio
 menu.AddOption(() => "Option 1", () => Console.WriteLine("You selected Option 1"));
 menu.AddOption(() => "Option 2", () => Console.WriteLine("You selected Option 2"));
 menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"));
+```
+
+## Prefix
+
+The prefix is the text shown before the name of the option.
+```cs
+    menu.SetOptionPrefix("Option: ")
+```
+
+## Selector
+
+The selector is the text shown before the name of the option when it is selected.
+
+```cs
+menu.SetOptionSelector(">");
 ```
 
 ## Dynamic Options
