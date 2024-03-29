@@ -41,6 +41,13 @@ menu.AddOption(() => "Option 2", () => Console.WriteLine("You selected Option 2"
 menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"));
 ```
 
+# Hidden options
+
+If you want to add a hidden option you can add hidden:true.
+To unhide options see [Editing options](Editing options)
+
+menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3", hidden:true));
+
 # Prefix
 
 The prefix is the text shown before the name of the option.
@@ -76,15 +83,15 @@ menu.AddOption("Option 1", () => EditOption(), ConsoleKey.A);
 
 # Editing Options
 
-Y̶o̶u̶ ̶c̶a̶n̶ ̶e̶d̶i̶t̶ ̶t̶h̶e̶ ̶m̶e̶n̶u̶ ̶o̶p̶t̶i̶o̶n̶s̶ ̶u̶s̶i̶n̶g̶ ̶t̶h̶e̶ ̶`̶E̶d̶i̶t̶O̶p̶t̶i̶o̶n̶s̶`̶ ̶m̶e̶t̶h̶o̶d̶.̶  
-This feature broke in recent updates and currently only allows getting text and removing options.
-If you want to edit an options action for now you can only remove it and re-add it.
+You can edit the menu options using the `EditOptions` method 
+
 ```csharp
 menu.EditOptions(options =>
 {
-    string optionText = options[0].GetText();
+    options[1].SetHidden(false);
+    options[2].SetText("Hello world!);
+    options[3] = new Option(() => $"Current Time: {DateTime.Now.ToString("HH:mm:ss")}", () => {});
     options.RemoveAt(0);
-    menu.AddOption(() => optionText, () => Console.WriteLine("You selected Option 1"));
 });
 ```
 For editing option text you must just remove the option and re-add it with the same action and different name.
