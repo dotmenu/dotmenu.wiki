@@ -44,7 +44,7 @@ menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"
 # Hidden options
 
 If you want to add a hidden option you can add hidden:true.
-To unhide options see [Editing options](#hidden-options)
+To unhide options see [Editing options](#editing-options)
 
 ```cs
 menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3", hidden:true));
