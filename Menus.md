@@ -76,21 +76,19 @@ menu.AddOption("Option 1", () => EditOption(), ConsoleKey.A);
 
 # Editing Options
 
-You can edit the menu options using the `EditOptions` method.
-
+Y̶o̶u̶ ̶c̶a̶n̶ ̶e̶d̶i̶t̶ ̶t̶h̶e̶ ̶m̶e̶n̶u̶ ̶o̶p̶t̶i̶o̶n̶s̶ ̶u̶s̶i̶n̶g̶ ̶t̶h̶e̶ ̶`̶E̶d̶i̶t̶O̶p̶t̶i̶o̶n̶s̶`̶ ̶m̶e̶t̶h̶o̶d̶.̶
+This feature broke in recent updates and currently only allows getting text and removing options.
+If you want to edit an options action for now you can only remove it and re-add it.
 ```csharp
 menu.EditOptions(options =>
 {
-    foreach (var option in options)
-    {
-        if (option.Text == "Option 2")
-        {
-            option.Text = "Option 4";
-            break;
-        }
-    }
+    string optionText = options[0].GetText();
+    options.RemoveAt(0);
+    menu.AddOption(() => optionText, () => Console.WriteLine("You selected Option 1"));
 });
 ```
+For editing option text you must just remove the option and re-add it with the same action and different name.
+This will be fixed in 1.3.
 
 # Running the menu
 
