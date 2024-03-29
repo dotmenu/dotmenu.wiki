@@ -1,4 +1,4 @@
-## Adding directive
+# Adding directive
 
 For the package to work you must add the Natesworks.DotMenu directive.
 
@@ -6,7 +6,7 @@ For the package to work you must add the Natesworks.DotMenu directive.
 using Natesworks.DotMenu;
 ```
 
-## Menu creation
+# Menu creation
 
 To create a menu, you must first create an instance of the `Menu` class.
 
@@ -14,7 +14,7 @@ To create a menu, you must first create an instance of the `Menu` class.
 Menu menu = Menu.New();
 ```
 
-## Prompt
+# Prompt
 
 The prompt is the message shown before the menu options.
 
@@ -22,7 +22,7 @@ The prompt is the message shown before the menu options.
 menu.SetPrompt("Select an option:");
 ```
 
-## Colors
+# Colors
 
 You can change the foreground and background colors using the `Colors` method.
 
@@ -31,7 +31,7 @@ menu.Color(OptionColor.Yellow, OptionColor.Blue);
 menu.ColorsWhenSelected(OptionColor.Blue, OptionColor.Yellow);
 ```
 
-## Options
+# Options
 
 To add options, you can use the `AddOption` method. First, you specify the option name, then the action that'll be run.
 
@@ -41,14 +41,14 @@ menu.AddOption(() => "Option 2", () => Console.WriteLine("You selected Option 2"
 menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"));
 ```
 
-## Prefix
+# Prefix
 
 The prefix is the text shown before the name of the option.
 ```cs
     menu.SetOptionPrefix("Option: ")
 ```
 
-## Selector
+# Selector
 
 The selector is the text shown before the name of the option when it is selected.
 
@@ -56,7 +56,7 @@ The selector is the text shown before the name of the option when it is selected
 menu.SetOptionSelector(">");
 ```
 
-## Dynamic Options
+# Dynamic Options
 
 Dynamic options are options that automatically update, when their value changes.
 
@@ -66,7 +66,7 @@ Here's an example of a menu option that shows the current time:
 menu.AddOption(() => $"Current Time: {DateTime.Now.ToString("HH:mm:ss")}", () => {});
 ```
 
-## Assigning Shortcuts (optional)
+# Assigning Shortcuts (optional)
 
 You can assign keyboard shortcuts by adding the ConsoleKey you want to use at the end of the AddOption method.
 
@@ -74,7 +74,7 @@ You can assign keyboard shortcuts by adding the ConsoleKey you want to use at th
 menu.AddOption("Option 1", () => EditOption(), ConsoleKey.A);
 ```
 
-## Editing Options
+# Editing Options
 
 You can edit the menu options using the `EditOptions` method.
 
@@ -92,7 +92,7 @@ menu.EditOptions(options =>
 });
 ```
 
-## Running the menu
+# Running the menu
 
 To run the menu, you can use the `Run` method.
 
