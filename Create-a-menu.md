@@ -1,4 +1,10 @@
-## Basics
+## Add directive
+
+```cs
+using Natesworks.DotMenu;
+```
+
+## Creating a menu
 
 To create a menu, you must first create an instance of the `Menu` class.
 
@@ -6,7 +12,7 @@ To create a menu, you must first create an instance of the `Menu` class.
 Menu menu = Menu.New();
 ```
 
-## Setting a prompt (optional)
+## Setting a prompt
 
 The prompt is the message shown before the menu options.
 
@@ -14,7 +20,7 @@ The prompt is the message shown before the menu options.
 menu.SetPrompt("Select an option:");
 ```
 
-## Set colors (optional)
+## Set colors
 
 You can change the foreground and background colors using the `Colors` method.
 
@@ -33,7 +39,7 @@ menu.AddOption(() => "Option 2", () => Console.WriteLine("You selected Option 2"
 menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"));
 ```
 
-## Dynamic Options (new)
+## Dynamic Options
 
 Dynamic options are options that automatically update, when their value changes.
 
@@ -74,5 +80,8 @@ menu.EditOptions(options =>
 To run the menu, you can use the `Run` method.
 
 ```csharp
-menu.Run();
+while(true)
+{
+   menu.Run(); 
+}
 ```
