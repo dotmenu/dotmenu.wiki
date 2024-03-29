@@ -96,8 +96,6 @@ menu.EditOptions(options =>
     options.RemoveAt(0);
 });
 ```
-For editing option text you must just remove the option and re-add it with the same action and different name.
-This will be fixed in 1.3.
 
 # Running the menu
 
