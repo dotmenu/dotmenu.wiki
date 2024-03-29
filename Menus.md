@@ -45,7 +45,7 @@ menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"
 
 The prefix is the text shown before the name of the option.
 ```cs
-    menu.SetOptionPrefix("Option: ")
+menu.SetOptionPrefix("Option: ")
 ```
 
 # Selector
