@@ -85,17 +85,8 @@ menu.AddOption("Option 1", () => EditOption(), ConsoleKey.A);
 
 # Editing Options
 
-You can edit the menu options using the `EditOptions` method 
-
-```csharp
-menu.EditOptions(options =>
-{
-    options[1].SetHidden(false);
-    options[2].SetText("Hello world!);
-    options[3] = new Option(() => $"Current Time: {DateTime.Now.ToString("HH:mm:ss")}", () => {});
-    options.RemoveAt(0);
-});
-```
+To edit options you can use `menu.options[index].Action()'
+Replace "menu" with the name of your menu, index with the options index and action with either SetText, SetAction, SetHidden.
 
 # Running the menu
 
