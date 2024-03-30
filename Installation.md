@@ -4,6 +4,14 @@
 dotnet add package Natesworks.Dotmenu --version 1.0.0
 ```
 
+# Adding directive
+
+After installing for the package to work you must add the Natesworks.DotMenu directive.
+
+```cs
+using Natesworks.DotMenu;
+```
+
 # Package Manager Console in Visual Studio
 
 ```
