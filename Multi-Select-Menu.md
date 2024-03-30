@@ -1,9 +1,9 @@
 # Menu creation
 
-To create a menu, you must first create an instance of the `Menu` class.
+To create a menu, you must first create an instance of the `MultiSelectMenu` class.
 
 ```csharp
-Menu menu = Menu.New();
+Menu menu = MultiSelectMenu.New();
 ```
 
 # Prompt
@@ -31,17 +31,29 @@ menu.AddOption(...,fg:OptionColor.White,bg:OptionColor.Black,selectedFg:OptionCo
 
 # Options
 
-To add options, you can use the `AddOption` method. First, you specify the option name, then the action that'll be run.
+To add options, you can use the `AddOption` method. All you need to do is specify the option name.
 
 ```csharp
-menu.AddOption(() => "Option 1", () => Console.WriteLine("You selected Option 1"));
-menu.AddOption(() => "Option 2", () => Console.WriteLine("You selected Option 2"));
-menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"));
+menu.AddOption(() => "Option";
+```
+
+# Action on enter
+
+To set the action to run when enter is pressed you can use the ActionOnEnter method.
+```cs
+multiselect.ActionOnEnter(() =>
+{
+    Console.WriteLine("Selected(tab) options:");
+    foreach (var index in multiselect._selectedOptions)
+    {
+        Console.WriteLine($"Option {index + 1}");
+    }
+});
 ```
 
 # Hidden options
 
-To make an option hidden you can add:
+Hidden option are options that are not visible in the menu until unhidden.
 
 ```cs
 menu.AddOption(...,hidden:true));
