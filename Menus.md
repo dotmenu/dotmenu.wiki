@@ -1,11 +1,3 @@
-# Adding directive
-
-For the package to work you must add the Natesworks.DotMenu directive.
-
-```cs
-using Natesworks.DotMenu;
-```
-
 # Menu creation
 
 To create a menu, you must first create an instance of the `Menu` class.
