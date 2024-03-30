@@ -24,11 +24,17 @@ menu.SetPrompt("Select an option:");
 
 # Colors
 
-You can change the foreground and background colors using the `Colors` method.
+You can change the foreground and background colors using the `Colors` method
 
 ```csharp
 menu.Color(OptionColor.Yellow, OptionColor.Blue);
 menu.ColorsWhenSelected(OptionColor.Blue, OptionColor.Yellow);
+```
+
+...or you can change it for one specific option by adding
+
+```cs
+menu.AddOption(...,fg:OptionColor.White,bg:OptionColor.Black,selectedFg:OptionColor.Black,selectedBg:OptionColor.White);
 ```
 
 # Options
@@ -47,14 +53,21 @@ If you want to add a hidden option you can add hidden:true.
 To unhide options see [Editing options](#editing-options)
 
 ```cs
-menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3", hidden:true));
+menu.AddOption(...,hidden:true));
 ```
 
 # Prefix
 
-The prefix is the text shown before the name of the option.
+The prefix is the text shown before the name of the option
+
 ```cs
-menu.SetOptionPrefix("Option: ")
+menu.SetOptionPrefix("Option: ");
+```
+
+...or you can change it for one specific option by adding
+
+```cs"
+menu.AddOption(...,prefix:"Option: ");
 ```
 
 # Selector
@@ -63,6 +76,12 @@ The selector is the text shown before the name of the option when it is selected
 
 ```cs
 menu.SetOptionSelector(">");
+```
+
+...or you can change it for one specific option by adding
+
+```cs"
+menu.AddOption(...,selector:">");
 ```
 
 # Dynamic Options
