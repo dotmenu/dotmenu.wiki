@@ -1,0 +1,110 @@
+# Menu creation
+
+To create a menu, you must first create an instance of the `Menu` class.
+
+```csharp
+Menu menu = Menu.New();
+```
+
+# Prompt
+
+The prompt is the message shown before the menu options.
+
+```csharp
+menu.SetPrompt("Select an option:");
+```
+
+# Colors
+
+You can change the foreground and background colors using the `Colors` method
+
+```csharp
+menu.Color(OptionColor.Yellow, OptionColor.Blue);
+menu.ColorsWhenSelected(OptionColor.Blue, OptionColor.Yellow);
+```
+
+...or you can change it for one specific option by adding
+
+```cs
+menu.AddOption(...,fg:OptionColor.White,bg:OptionColor.Black,selectedFg:OptionColor.Black,selectedBg:OptionColor.White);
+```
+
+# Options
+
+To add options, you can use the `AddOption` method. First, you specify the option name, then the action that'll be run.
+
+```csharp
+menu.AddOption(() => "Option 1", () => Console.WriteLine("You selected Option 1"));
+menu.AddOption(() => "Option 2", () => Console.WriteLine("You selected Option 2"));
+menu.AddOption(() => "Option 3", () => Console.WriteLine("You selected Option 3"));
+```
+
+# Hidden options
+
+To make an option hidden you can add:
+
+```cs
+menu.AddOption(...,hidden:true));
+```
+
+To unhide options see [Editing options](#editing-options)
+
+# Prefix
+
+The prefix is the text shown before the name of the option
+
+```cs
+menu.SetOptionPrefix("Option: ");
+```
+
+...or you can change it for one specific option by adding
+
+```cs"
+menu.AddOption(...,prefix:"Option: ");
+```
+
+# Selector
+
+The selector is the text shown before the name of the option when it is selected.
+
+```cs
+menu.SetOptionSelector(">");
+```
+
+...or you can change it for one specific option by adding
+
+```cs"
+menu.AddOption(...,selector:">");
+```
+
+# Dynamic Options
+
+Dynamic options are options that automatically update, when their value changes.
+
+```cs
+menu.AddOption(() => $"Current Time: {DateTime.Now.ToString("HH:mm:ss")}",...);
+```
+
+# Assigning Shortcuts
+
+You can assign keyboard shortcuts by adding the ConsoleKey you want to use at the end of the AddOption method.
+
+```csharp
+menu.AddOption(..., ConsoleKey.A);
+```
+
+# Editing Options
+
+To edit options you can use `menu.options[index].Action()'
+Replace "menu" with the name of your menu, index with the options index and action with either SetText or SetHidden.
+
+# Running the menu
+
+To run the menu, you can use the `Run` method.
+
+```csharp
+while(true)
+{
+   menu.Run(); 
+}
+```
