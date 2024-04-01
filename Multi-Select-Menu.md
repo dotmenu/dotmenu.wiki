@@ -37,6 +37,14 @@ To add options, you can use the `AddOption` method. All you need to do is specif
 menu.AddOption(() => "Option";
 ```
 
+# Getting checked optionz
+
+To get the selected option you can use the GetCheckedOptions method
+
+```cs
+List<int> checkedOptions = menu.GetCheckedOptions();
+```
+
 # Action on enter
 
 To set the action to run when enter is pressed you can use the ActionOnEnter method.
